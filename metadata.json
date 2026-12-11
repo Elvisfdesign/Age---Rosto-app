@@ -1,0 +1,6 @@
+{
+  "name": "AgeLens",
+  "description": "Discover yourself through time. Estimate your apparent age and explore realistic younger and older portraits of yourself.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
